@@ -1,27 +1,27 @@
 {
-  "updated_at": "2026-12-03T13:05:21.073106+09:00",
+  "updated_at": "2026-12-03T13:10:28.566613+09:00",
   "indices": [
     {
       "name": "KOSPI",
       "flag": "🇰🇷",
-      "val": 5527.57,
-      "chg": 178.71,
-      "chgPct": 3.34,
+      "val": 5513.77,
+      "chg": 164.91,
+      "chgPct": 3.08,
       "realtime": true
     },
     {
       "name": "KOSDAQ",
       "flag": "🇰🇷",
-      "val": 750.98,
-      "chg": 18.78,
-      "chgPct": 2.56,
+      "val": 750.99,
+      "chg": 18.79,
+      "chgPct": 2.57,
       "realtime": true
     },
     {
       "name": "다우존스",
       "flag": "🇺🇸",
-      "val": 51257.32,
-      "chg": 1238.62,
+      "val": 51257.3,
+      "chg": 1238.6,
       "chgPct": 2.48,
       "realtime": false
     },
