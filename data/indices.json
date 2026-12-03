@@ -1,20 +1,20 @@
 {
-  "updated_at": "2026-12-03T12:30:33.613736+09:00",
+  "updated_at": "2026-12-03T12:35:22.081883+09:00",
   "indices": [
     {
       "name": "KOSPI",
       "flag": "🇰🇷",
-      "val": 5500.65,
-      "chg": 151.79,
-      "chgPct": 2.84,
+      "val": 5503.8,
+      "chg": 154.94,
+      "chgPct": 2.9,
       "realtime": true
     },
     {
       "name": "KOSDAQ",
       "flag": "🇰🇷",
-      "val": 750.72,
-      "chg": 18.52,
-      "chgPct": 2.53,
+      "val": 751.6,
+      "chg": 19.4,
+      "chgPct": 2.65,
       "realtime": true
     },
     {
