@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T03:55:19.901598+09:00",
+  "updated_at": "2026-12-05T04:00:44.634162+09:00",
   "indices": [
     {
       "name": "KOSPI",
@@ -20,17 +20,17 @@
     {
       "name": "다우존스",
       "flag": "🇺🇸",
-      "val": 50854.6,
-      "chg": 79.66,
-      "chgPct": 0.16,
+      "val": 50867.73,
+      "chg": 92.79,
+      "chgPct": 0.18,
       "realtime": false
     },
     {
       "name": "나스닥",
       "flag": "🇺🇸",
-      "val": 24179.42,
-      "chg": 49.92,
-      "chgPct": 0.21,
+      "val": 24182.08,
+      "chg": 52.58,
+      "chgPct": 0.22,
       "realtime": false
     }
   ]
