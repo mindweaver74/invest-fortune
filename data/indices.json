@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T21:00:54.107431+09:00",
+  "updated_at": "2026-12-09T21:05:22.136591+09:00",
   "indices": [
     {
       "name": "KOSPI",
@@ -23,6 +23,14 @@
       "val": 50738.8,
       "chg": -196.53,
       "chgPct": -0.39,
+      "realtime": false
+    },
+    {
+      "name": "나스닥",
+      "flag": "🇺🇸",
+      "val": 24026.1,
+      "chg": -773.94,
+      "chgPct": -3.12,
       "realtime": false
     }
   ]
