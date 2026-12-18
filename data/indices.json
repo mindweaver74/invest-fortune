@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-18T13:36:42.849940+09:00",
+  "updated_at": "2026-12-18T13:40:44.924368+09:00",
   "indices": [
+    {
+      "name": "KOSPI",
+      "flag": "🇰🇷",
+      "val": 5160.1,
+      "chg": 6.44,
+      "chgPct": 0.12,
+      "realtime": true
+    },
+    {
+      "name": "KOSDAQ",
+      "flag": "🇰🇷",
+      "val": 750.54,
+      "chg": 7.08,
+      "chgPct": 0.95,
+      "realtime": true
+    },
     {
       "name": "다우존스",
       "flag": "🇺🇸",
